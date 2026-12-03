@@ -31,9 +31,10 @@ I build products end to end: event-driven Node.js / TypeScript backends, React a
 | Project | What it shows |
 |---|---|
 | [**event-driven-orders**](https://github.com/nehaldave/event-driven-orders) | Node.js + TypeScript microservices (orders, payments, notifications) over RabbitMQ: transactional outbox, idempotent consumers, retries with backoff and a dead-letter queue, PostgreSQL + Redis, Docker Compose, Jest tests, GitHub Actions CI with an end-to-end test |
+| [**job-match-agent**](https://github.com/nehaldave/job-match-agent) | TypeScript CLI that ranks job posts against a profile with the Claude API: structured extraction via tool use + Zod, a deterministic fit score, and cover notes fact-checked so they never invent skills, years or numbers |
 | [**nehaldave.github.io**](https://github.com/nehaldave/nehaldave.github.io) | This portfolio: Next.js static export, TypeScript, Tailwind CSS and Framer Motion, deployed to GitHub Pages by GitHub Actions |
 
-_More on the way: a multi-tenant Next.js SaaS starter, an Elasticsearch search service, and a Claude-powered developer tool._
+_More on the way: a multi-tenant Next.js SaaS starter and an Elasticsearch search service._
 
 ## Get in touch
 
