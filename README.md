@@ -2,6 +2,8 @@
 
 **Full-Stack Software Engineer · 8+ years** · Ahmedabad, India · Open to remote roles, freelance work and EU relocation
 
+🌐 **Portfolio: [nehaldave.github.io](https://nehaldave.github.io)**
+
 I build products end to end: event-driven Node.js / TypeScript backends, React and Next.js frontends, and the Docker / CI/CD pipelines that ship them. I started with Android apps, moved to full-stack JavaScript, and for the last five years I've been designing microservices for a SaaS product.
 
 ## What I work with
@@ -28,12 +30,14 @@ I build products end to end: event-driven Node.js / TypeScript backends, React a
 
 | Project | What it shows |
 |---|---|
-| [**event-driven-orders**](https://github.com/nehaldave/event-driven-orders) | Node.js + TypeScript microservices (orders, payments, notifications) over RabbitMQ: transactional outbox, idempotent consumers, retries with backoff and a dead-letter queue, PostgreSQL + Redis, Docker Compose, Jest tests, GitHub Actions CI |
+| [**event-driven-orders**](https://github.com/nehaldave/event-driven-orders) | Node.js + TypeScript microservices (orders, payments, notifications) over RabbitMQ: transactional outbox, idempotent consumers, retries with backoff and a dead-letter queue, PostgreSQL + Redis, Docker Compose, Jest tests, GitHub Actions CI with an end-to-end test |
+| [**nehaldave.github.io**](https://github.com/nehaldave/nehaldave.github.io) | This portfolio: Next.js static export, TypeScript, Tailwind CSS and Framer Motion, deployed to GitHub Pages by GitHub Actions |
 
-_More projects on the way: a multi-tenant Next.js SaaS starter, an Elasticsearch search service, and a Claude-powered developer tool._
+_More on the way: a multi-tenant Next.js SaaS starter, an Elasticsearch search service, and a Claude-powered developer tool._
 
 ## Get in touch
 
+- 🌐 [Portfolio](https://nehaldave.github.io)
 - 💼 [LinkedIn](https://www.linkedin.com/in/nehal-dave-534947143)
 - 📧 nehaldave4646@gmail.com
 - 🌍 Open to: remote (worldwide), Ahmedabad, Gandhinagar, Pune, Indore, Bengaluru, and EU roles with visa sponsorship
